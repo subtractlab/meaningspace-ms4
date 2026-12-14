@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="t d">
+  <title id="t">Design (2026-12-15): who and where, zero-trust shelves, tasks that bundle sections by address</title>
+  <desc id="d">A task in the future axis is an editable JSON list of addresses such as X:L120, X:L480, Y:L30 and Z:L15. It bundles sections from several conversations, which are Parquet and never rewritten. Each conversation carries one tag with who, where, its number and its parent. The gate stamps who from the login identity; without an identity there is no key and the shelf stays closed.</desc>
+  <style>
+    text{font-family:"Helvetica Neue",Arial,"Noto Sans",sans-serif;fill:#1f1d1a}
+    .s{fill:#6b665e}
+    .ln{stroke:#1f1d1a;stroke-width:1.4;fill:none}
+    .ln2{stroke:#9a958c;stroke-width:1;fill:none}
+    .acc{stroke:#a3412b;stroke-width:1.5;fill:none}
+    .accd{stroke:#a3412b;stroke-width:1.3;fill:none;stroke-dasharray:5 4}
+    .conv{stroke:#6b665e;stroke-width:1;stroke-dasharray:3 4}
+  </style>
+  <rect width="1000" height="620" fill="#faf9f6"/>
+  <text x="36" y="40" font-size="20" font-weight="600">Design (2026-12-15) — not yet running</text>
+  <text class="s" x="36" y="62" font-size="13">Who and where for every conversation · zero-trust shelves · tasks that bundle sections by address</text>
+
+  <!-- future axis -->
+  <text class="s" x="36" y="112" font-size="12.5">Future axis (JSON, editable)</text>
+  <rect class="ln" x="36" y="124" width="150" height="44"/><text x="111" y="151" font-size="15" text-anchor="middle">Vision</text>
+  <path class="ln2" d="M186 146 H232"/>
+  <rect class="ln" x="232" y="124" width="150" height="44"/><text x="307" y="151" font-size="15" text-anchor="middle">Project</text>
+  <path class="ln2" d="M382 146 H428"/>
+  <rect x="428" y="124" width="536" height="44" fill="#fff" stroke="#a3412b" stroke-width="1.4"/>
+  <text x="444" y="151" font-size="15" font-weight="600">Task</text>
+  <text x="500" y="151" font-size="14" style="fill:#a3412b">X:L120 · X:L480 · Y:L30 · Z:L15</text>
+  <text class="s" x="964" y="112" font-size="12.5" text-anchor="end">bundling a section = adding one address</text>
+
+  <!-- bundle arrows -->
+  <path class="acc" d="M540 168 C520 230 320 240 305 310"/>
+  <path class="acc" d="M610 168 C600 230 440 250 431 310"/>
+  <path class="acc" d="M690 168 C690 230 641 260 641 310"/>
+  <path class="acc" d="M760 168 C780 230 866 260 871 310"/>
+
+  <!-- conversations with sections -->
+  <text class="s" x="36" y="292" font-size="12.5">Sections (Parquet, never rewritten)</text>
+  <rect class="ln" x="36" y="300" width="460" height="64"/>
+  <rect class="ln2" x="250" y="310" width="110" height="44"/><text x="305" y="337" font-size="13" text-anchor="middle">X:L120</text>
+  <rect class="ln2" x="376" y="310" width="110" height="44"/><text x="431" y="337" font-size="13" text-anchor="middle">X:L480</text>
+  <text x="50" y="337" font-size="14" font-weight="600">X</text>
+  <rect class="ln" x="516" y="300" width="230" height="64"/>
+  <rect class="ln2" x="586" y="310" width="110" height="44"/><text x="641" y="337" font-size="13" text-anchor="middle">Y:L30</text>
+  <text x="530" y="337" font-size="14" font-weight="600">Y</text>
+  <rect class="ln" x="766" y="300" width="198" height="64"/>
+  <rect class="ln2" x="816" y="310" width="110" height="44"/><text x="871" y="337" font-size="13" text-anchor="middle">Z:L15</text>
+  <text x="780" y="337" font-size="14" font-weight="600">Z</text>
+
+  <!-- per-conversation tag -->
+  <path class="ln2" d="M100 364 V396 M630 364 V396 M860 364 V396"/>
+  <rect x="36" y="396" width="928" height="56" fill="#f0ece2" stroke="#9a958c"/>
+  <text x="52" y="420" font-size="14" font-weight="600">One tag per conversation</text>
+  <text class="s" x="52" y="440" font-size="12.5">who · where · conversation number · parent tag (the session that started it, or the one it moved from)</text>
+
+  <!-- gate -->
+  <rect class="ln" x="36" y="500" width="240" height="70"/>
+  <text x="52" y="526" font-size="14" font-weight="600">Login identity</text>
+  <text class="s" x="52" y="546" font-size="12">any identity provider</text>
+  <path class="ln" d="M276 535 H356"/>
+  <rect class="ln" x="356" y="500" width="200" height="70"/>
+  <text x="372" y="526" font-size="14" font-weight="600">Gate</text>
+  <text class="s" x="372" y="546" font-size="12">stamps "who" on the tag</text>
+  <path class="ln2" d="M456 500 V452"/>
+  <path class="ln" d="M556 535 H636"/>
+  <rect x="636" y="500" width="328" height="70" fill="#fff" stroke="#a3412b" stroke-width="1.4"/>
+  <text x="652" y="526" font-size="14" font-weight="600" style="fill:#a3412b">Zero trust</text>
+  <text class="s" x="652" y="546" font-size="12">no identity → no key → the shelf stays closed</text>
+  <text class="s" x="500" y="604" font-size="12" text-anchor="middle">A turn is cut where a person speaks. Sections are referred to as conversation:L line.</text>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-labelledby="t d">
+  <title id="t">MS4: three vectors over a lossless ground</title>
+  <desc id="d">At the bottom, every line of every conversation is kept with a line number. The AI writes a divider each time the topic changes; the spans between dividers are talklines. A talkline vector embeds the divider, a turn vector embeds each exchange, and a row vector embeds each line. A question picks talklines, a matching turn lifts its parent talkline, and the nearest lines are returned verbatim with their address.</desc>
+  <style>
+    text{font-family:"Helvetica Neue",Arial,"Noto Sans",sans-serif;fill:#1f1d1a}
+    .s{fill:#6b665e}
+    .ln{stroke:#1f1d1a;stroke-width:1.4;fill:none}
+    .ln2{stroke:#9a958c;stroke-width:1;fill:none}
+    .cut{stroke:#1f1d1a;stroke-width:1.6}
+    .conv{stroke:#6b665e;stroke-width:1;stroke-dasharray:3 4}
+    .hit{fill:#e6dfcf}
+    .arrow{stroke:#a3412b;stroke-width:1.8;fill:none}
+    .arrowd{stroke:#a3412b;stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+  </style>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a3412b"/></marker>
+  </defs>
+  <rect width="1000" height="640" fill="#faf9f6"/>
+
+  <!-- left labels -->
+  <text x="36" y="206" font-size="17" font-weight="600">Talkline vector</text>
+  <text class="s" x="36" y="226" font-size="12.5">one per topic: the divider</text>
+  <text class="s" x="36" y="242" font-size="12.5">the AI wrote, embedded</text>
+  <text x="36" y="336" font-size="17" font-weight="600">Turn vector</text>
+  <text class="s" x="36" y="356" font-size="12.5">one per exchange,</text>
+  <text class="s" x="36" y="372" font-size="12.5">unsummarized</text>
+  <text x="36" y="440" font-size="17" font-weight="600">Row vector</text>
+  <text class="s" x="36" y="460" font-size="12.5">one per line</text>
+  <text x="36" y="520" font-size="17" font-weight="600">Ground (CIT)</text>
+  <text class="s" x="36" y="540" font-size="12.5">every line kept,</text>
+  <text class="s" x="36" y="556" font-size="12.5">numbered, never rewritten</text>
+
+  <!-- conversation boundary -->
+  <line class="conv" x1="600" y1="140" x2="600" y2="580"/>
+  <text class="s" x="410" y="600" font-size="12.5" text-anchor="middle">conversation X</text>
+  <text class="s" x="780" y="600" font-size="12.5" text-anchor="middle">conversation Y</text>
+
+  <!-- talkline cuts (where the topic changed) -->
+  <line class="cut" x1="360" y1="170" x2="360" y2="560"/>
+  <line class="cut" x1="480" y1="170" x2="480" y2="560"/>
+  <line class="cut" x1="770" y1="170" x2="770" y2="560"/>
+  <text class="s" x="770" y="160" font-size="12" text-anchor="middle">divider</text>
+  <text class="s" x="360" y="162" font-size="12" text-anchor="middle">divider</text>
+
+  <!-- talklines -->
+  <rect class="ln" x="244" y="180" width="112" height="70"/>
+  <rect class="hit" x="364" y="180" width="112" height="70"/>
+  <rect class="ln" x="364" y="180" width="112" height="70"/>
+  <rect class="ln" x="484" y="180" width="108" height="70"/>
+  <rect class="ln" x="608" y="180" width="158" height="70"/>
+  <rect class="ln" x="774" y="180" width="186" height="70"/>
+  <text x="256" y="208" font-size="15" font-weight="600">A</text><text class="s" x="256" y="230" font-size="12">decided</text>
+  <text x="376" y="208" font-size="15" font-weight="600">B</text><text class="s" x="376" y="230" font-size="12">overturned</text>
+  <text x="496" y="208" font-size="15" font-weight="600">C</text><text class="s" x="496" y="230" font-size="12">open</text>
+  <text x="620" y="208" font-size="15" font-weight="600">D</text><text class="s" x="620" y="230" font-size="12">decided · advance</text>
+  <text x="786" y="208" font-size="15" font-weight="600">E</text><text class="s" x="786" y="230" font-size="12">open · start</text>
+
+  <!-- turns: one circle per exchange -->
+  <g class="ln2">
+    <circle cx="268" cy="345" r="9"/><circle cx="310" cy="345" r="9"/>
+    <circle cx="388" cy="345" r="9"/><circle cx="452" cy="345" r="9"/>
+    <circle cx="512" cy="345" r="9"/><circle cx="560" cy="345" r="9"/>
+    <circle cx="636" cy="345" r="9"/><circle cx="690" cy="345" r="9"/><circle cx="744" cy="345" r="9"/>
+    <circle cx="800" cy="345" r="9"/><circle cx="856" cy="345" r="9"/><circle cx="912" cy="345" r="9"/>
+  </g>
+  <circle cx="420" cy="345" r="9" fill="#e6dfcf" stroke="#a3412b" stroke-width="1.6"/>
+
+  <!-- rows: one dot per line -->
+  <g fill="#9a958c">
+    <circle cx="252" cy="448" r="3"/><circle cx="266" cy="448" r="3"/><circle cx="280" cy="448" r="3"/><circle cx="294" cy="448" r="3"/><circle cx="308" cy="448" r="3"/><circle cx="322" cy="448" r="3"/><circle cx="336" cy="448" r="3"/><circle cx="350" cy="448" r="3"/>
+    <circle cx="372" cy="448" r="3"/><circle cx="386" cy="448" r="3"/><circle cx="400" cy="448" r="3"/><circle cx="442" cy="448" r="3"/><circle cx="456" cy="448" r="3"/><circle cx="470" cy="448" r="3"/>
+    <circle cx="492" cy="448" r="3"/><circle cx="506" cy="448" r="3"/><circle cx="520" cy="448" r="3"/><circle cx="534" cy="448" r="3"/><circle cx="548" cy="448" r="3"/><circle cx="562" cy="448" r="3"/><circle cx="576" cy="448" r="3"/><circle cx="590" cy="448" r="3"/>
+    <circle cx="616" cy="448" r="3"/><circle cx="630" cy="448" r="3"/><circle cx="644" cy="448" r="3"/><circle cx="658" cy="448" r="3"/><circle cx="672" cy="448" r="3"/><circle cx="686" cy="448" r="3"/><circle cx="700" cy="448" r="3"/><circle cx="714" cy="448" r="3"/><circle cx="728" cy="448" r="3"/><circle cx="742" cy="448" r="3"/><circle cx="756" cy="448" r="3"/>
+    <circle cx="782" cy="448" r="3"/><circle cx="796" cy="448" r="3"/><circle cx="810" cy="448" r="3"/><circle cx="824" cy="448" r="3"/><circle cx="838" cy="448" r="3"/><circle cx="852" cy="448" r="3"/><circle cx="866" cy="448" r="3"/><circle cx="880" cy="448" r="3"/><circle cx="894" cy="448" r="3"/><circle cx="908" cy="448" r="3"/><circle cx="922" cy="448" r="3"/><circle cx="936" cy="448" r="3"/><circle cx="950" cy="448" r="3"/>
+  </g>
+  <circle cx="414" cy="448" r="4.5" fill="#a3412b"/><circle cx="428" cy="448" r="4.5" fill="#a3412b"/>
+
+  <!-- ground: one tick per line -->
+  <g class="ln2">
+    <path d="M252 505v24M266 505v24M280 505v24M294 505v24M308 505v24M322 505v24M336 505v24M350 505v24M372 505v24M386 505v24M400 505v24M414 505v24M428 505v24M442 505v24M456 505v24M470 505v24M492 505v24M506 505v24M520 505v24M534 505v24M548 505v24M562 505v24M576 505v24M590 505v24"/>
+    <path d="M616 505v24M630 505v24M644 505v24M658 505v24M672 505v24M686 505v24M700 505v24M714 505v24M728 505v24M742 505v24M756 505v24M782 505v24M796 505v24M810 505v24M824 505v24M838 505v24M852 505v24M866 505v24M880 505v24M894 505v24M908 505v24M922 505v24M936 505v24M950 505v24"/>
+  </g>
+  <text class="s" x="252" y="550" font-size="11" text-anchor="middle">L1</text>
+  <text x="421" y="550" font-size="11" text-anchor="middle" style="fill:#a3412b">L13–14</text>
+  <text class="s" x="616" y="550" font-size="11" text-anchor="middle">L1</text>
+
+  <!-- question -->
+  <rect x="356" y="66" width="128" height="40" rx="20" fill="#1f1d1a"/>
+  <text x="420" y="91" font-size="15" text-anchor="middle" style="fill:#faf9f6">question</text>
+  <path class="arrow" d="M420 108 V174" marker-end="url(#ah)"/>
+  <text x="432" y="146" font-size="12" style="fill:#a3412b">1 · pick talklines (vector + words)</text>
+  <path class="arrowd" d="M420 334 V258" marker-end="url(#ah)"/>
+  <text x="432" y="300" font-size="12" style="fill:#a3412b">2 · a matching turn lifts its talkline</text>
+  <path class="arrow" d="M398 252 C380 330 400 400 414 438" marker-end="url(#ah)"/>
+  <text x="250" y="400" font-size="12" style="fill:#a3412b">3 · descend to the nearest lines</text>
+
+  <!-- returned -->
+  <rect x="620" y="56" width="340" height="68" fill="#fff" stroke="#a3412b" stroke-width="1.2"/>
+  <text x="636" y="80" font-size="13" font-weight="600">4 · returned to the AI</text>
+  <text class="s" x="636" y="100" font-size="12">heading: B · overturned · date · X:L9–20</text>
+  <text class="s" x="636" y="116" font-size="12">lines X:L13–14, verbatim</text>
+
+  <text x="36" y="40" font-size="20" font-weight="600">MS4 — three vectors over a lossless ground</text>
+  <text class="s" x="36" y="64" font-size="13">Crystallizing picks up the dividers: 0 LLM calls.</text>
+  <text class="s" x="500" y="628" font-size="12" text-anchor="middle">Solid vertical line: a divider the AI wrote when the topic changed. Dashed: a conversation boundary.</text>
+</svg>

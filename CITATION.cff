@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you refer to this design, please cite it as below."
+title: "MeaningSpace MS4: a dated design record"
+type: software
+authors:
+  - family-names: Okuda
+    given-names: Koji
+    orcid: "https://orcid.org/0009-0003-9251-8455"
+    affiliation: SubtractLab
+    website: "https://subtractlab.com"
+version: v1.0.0
+date-released: "2026-12-15"
+repository-code: "https://github.com/subtractlab/meaningspace-ms4"
+url: "https://subtractlab.com"
+license: CC-BY-4.0
+keywords:
+  - "AI memory"
+  - "conversational memory"
+  - "LLM agents"
+  - "SubtractLab"
+preferred-citation:
+  type: report
+  title: "MeaningSpace: Keep Every Word, Load Only the Meaning"
+  authors:
+    - family-names: Okuda
+      given-names: Koji
+      orcid: "https://orcid.org/0009-0003-9251-8455"
+      affiliation: SubtractLab
+  institution:
+    name: SubtractLab
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25202748"
+  url: "https://subtractlab.com/papers/meaningspace.html"
+  notes: "Draft v0.4, not peer reviewed"
